@@ -1,0 +1,41 @@
+abandon_stage,abandon_reason,responses,mobile_share_pct,desktop_share_pct,mobile_vs_desktop_lift
+Before product view,Not ready to buy,3959,12.06,11.63,1.04
+Before product view,Just browsing,13723,41.47,41.03,1.01
+Before product view,Other,3406,10.27,10.23,1.0
+Before product view,Found a better option,5404,16.24,16.35,0.99
+Before product view,Price too high,6713,19.96,20.77,0.96
+Before product view,Delivery too slow,1,0.0,0.0,
+Cart,Changed my mind,2244,16.22,15.06,1.08
+Cart,Other,1701,12.06,11.87,1.02
+Cart,Extra shipping costs too high,4232,29.87,29.81,1.0
+Cart,Comparing prices elsewhere,2886,20.25,20.56,0.98
+Cart,Waiting for a discount,1707,11.94,12.24,0.98
+Cart,Delivery too slow,1407,9.65,10.47,0.92
+Cart,Forced account creation,1,0.01,0.0,
+Cart,Site error / page stuck,1,0.01,0.0,
+Payment authorization,UPI request expired,95,20.57,10.27,2.0
+Payment authorization,Payment failed / OTP timeout,263,46.52,39.73,1.17
+Payment authorization,Payment page too slow,49,7.59,8.56,0.89
+Payment authorization,Other,46,6.96,8.22,0.85
+Payment authorization,Security / trust concerns,56,7.28,11.3,0.64
+Payment authorization,Card declined,99,11.08,21.92,0.51
+Payment method,Payment page too slow,368,14.29,9.95,1.44
+Payment method,No preferred payment method,779,30.24,21.1,1.43
+Payment method,Changed my mind,358,12.47,12.05,1.03
+Payment method,Extra costs at payment,461,15.12,17.08,0.89
+Payment method,Other,334,10.87,12.51,0.87
+Payment method,Security / trust concerns,607,17.0,27.31,0.62
+Product page,Other,10545,6.03,5.94,1.02
+Product page,Just browsing,60009,34.21,33.97,1.01
+Product page,Not ready to buy,17481,9.97,9.88,1.01
+Product page,Price too high,42071,23.92,23.95,1.0
+Product page,Found a better option,31622,17.93,18.1,0.99
+Product page,Delivery too slow,14078,7.94,8.15,0.97
+Product page,Changed my mind,1,0.0,0.0,
+Product page,Comparing prices elsewhere,1,0.0,0.0,
+Shipping / address form,Address form too long,1565,30.17,18.26,1.65
+Shipping / address form,Forced account creation,1424,26.77,17.81,1.5
+Shipping / address form,Site error / page stuck,570,8.94,10.22,0.87
+Shipping / address form,Extra shipping costs too high,735,11.02,14.06,0.78
+Shipping / address form,Other,802,11.77,15.78,0.75
+Shipping / address form,Delivery too slow,964,11.33,23.87,0.47

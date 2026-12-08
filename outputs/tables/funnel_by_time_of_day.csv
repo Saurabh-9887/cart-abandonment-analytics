@@ -1,0 +1,36 @@
+time_of_day,group_sessions,step_order,step_name,sessions_reached,pct_of_group_sessions,pct_of_previous_step,drop_off_pct_of_previous
+Night (00-05),11660,0,Session start,11660,100.0,100.0,0.0
+Night (00-05),11660,1,Product view,10053,86.22,86.22,13.78
+Night (00-05),11660,2,Add to cart,1058,9.07,10.52,89.48
+Night (00-05),11660,3,Checkout started,416,3.57,39.32,60.68
+Night (00-05),11660,4,Shipping details completed,224,1.92,53.85,46.15
+Night (00-05),11660,5,Payment details completed,146,1.25,65.18,34.82
+Night (00-05),11660,6,Order placed,127,1.09,86.99,13.01
+Morning (06-11),102512,0,Session start,102512,100.0,100.0,0.0
+Morning (06-11),102512,1,Product view,88459,86.29,86.29,13.71
+Morning (06-11),102512,2,Add to cart,14782,14.42,16.71,83.29
+Morning (06-11),102512,3,Checkout started,8786,8.57,59.44,40.56
+Morning (06-11),102512,4,Shipping details completed,6114,5.96,69.59,30.41
+Morning (06-11),102512,5,Payment details completed,4783,4.67,78.23,21.77
+Morning (06-11),102512,6,Order placed,4506,4.4,94.21,5.79
+Afternoon (12-16),121297,0,Session start,121297,100.0,100.0,0.0
+Afternoon (12-16),121297,1,Product view,104448,86.11,86.11,13.89
+Afternoon (12-16),121297,2,Add to cart,16841,13.88,16.12,83.88
+Afternoon (12-16),121297,3,Checkout started,9697,7.99,57.58,42.42
+Afternoon (12-16),121297,4,Shipping details completed,6421,5.29,66.22,33.78
+Afternoon (12-16),121297,5,Payment details completed,4846,4.0,75.47,24.53
+Afternoon (12-16),121297,6,Order placed,4518,3.72,93.23,6.77
+Evening (17-20),107000,0,Session start,107000,100.0,100.0,0.0
+Evening (17-20),107000,1,Product view,92379,86.34,86.34,13.66
+Evening (17-20),107000,2,Add to cart,14375,13.43,15.56,84.44
+Evening (17-20),107000,3,Checkout started,8006,7.48,55.69,44.31
+Evening (17-20),107000,4,Shipping details completed,5261,4.92,65.71,34.29
+Evening (17-20),107000,5,Payment details completed,3939,3.68,74.87,25.13
+Evening (17-20),107000,6,Order placed,3684,3.44,93.53,6.47
+Late evening (21-23),57531,0,Session start,57531,100.0,100.0,0.0
+Late evening (21-23),57531,1,Product view,49630,86.27,86.27,13.73
+Late evening (21-23),57531,2,Add to cart,6467,11.24,13.03,86.97
+Late evening (21-23),57531,3,Checkout started,3137,5.45,48.51,51.49
+Late evening (21-23),57531,4,Shipping details completed,1881,3.27,59.96,40.04
+Late evening (21-23),57531,5,Payment details completed,1329,2.31,70.65,29.35
+Late evening (21-23),57531,6,Order placed,1225,2.13,92.17,7.83

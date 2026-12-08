@@ -1,0 +1,2 @@
+total_sessions,unique_visitors,product_view_sessions,cart_sessions,checkout_starts,shipping_completed,payment_completed,orders,conversion_pct,cart_abandonment_pct,checkout_completion_pct,avg_order_value_inr,gross_revenue_inr,net_revenue_inr,abandoned_cart_value_inr,recoverable_revenue_inr,mobile_session_share_pct,mobile_conversion_pct,desktop_conversion_pct,mobile_desktop_gap_pp,payment_failure_rate_pct
+400000,199271,344969,53523,30042,19901,15043,14060,3.52,73.73,46.8,2359.43,33173645.65,31817494.5,108915893.0,16337383.95,59.84,2.76,4.98,2.22,6.53

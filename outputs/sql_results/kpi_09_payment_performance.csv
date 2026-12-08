@@ -1,0 +1,6 @@
+payment_method,payment_sessions,orders,failed_sessions,success_rate_pct,failure_rate_pct,avg_attempts,revenue_inr
+UPI,6263,6134,129,97.94,2.06,1.02,14128871.6
+Card,4477,4031,446,90.04,9.96,1.19,9742342.5
+Wallet,1491,1390,101,93.23,6.77,1.07,3219231.25
+Netbanking,1468,1236,232,84.2,15.8,1.25,3021146.75
+COD,1344,1269,75,94.42,5.58,1.05,3062053.55

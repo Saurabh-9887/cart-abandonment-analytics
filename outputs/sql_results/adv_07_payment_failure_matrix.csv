@@ -1,0 +1,15 @@
+payment_method,payment_error,failures,failures_total,share_of_method_failures_pct,share_of_all_payment_sessions_pct
+Card,OTP timeout,207,446,46.41,1.38
+Card,Card declined,129,446,28.92,0.86
+Netbanking,Bank page timeout,105,232,45.26,0.7
+UPI,UPI collect request expired,82,129,63.57,0.55
+Netbanking,Login failed,79,232,34.05,0.53
+Card,3DS page error,56,446,12.56,0.37
+Card,Insufficient funds,54,446,12.11,0.36
+Wallet,Wallet server error,52,101,51.49,0.35
+Wallet,Wallet balance insufficient,49,101,48.51,0.33
+Netbanking,Session expired,48,232,20.69,0.32
+COD,Pincode not serviceable,47,75,62.67,0.31
+UPI,UPI app error,32,129,24.81,0.21
+COD,COD limit exceeded,28,75,37.33,0.19
+UPI,Insufficient funds,15,129,11.63,0.1

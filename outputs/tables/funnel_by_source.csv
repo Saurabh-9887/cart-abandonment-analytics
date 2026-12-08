@@ -1,0 +1,43 @@
+traffic_source,group_sessions,step_order,step_name,sessions_reached,pct_of_group_sessions,pct_of_previous_step,drop_off_pct_of_previous
+Organic Search,107246,0,Session start,107246,100.0,100.0,0.0
+Organic Search,107246,1,Product view,93665,87.34,87.34,12.66
+Organic Search,107246,2,Add to cart,15057,14.04,16.08,83.92
+Organic Search,107246,3,Checkout started,8722,8.13,57.93,42.07
+Organic Search,107246,4,Shipping details completed,5935,5.53,68.05,31.95
+Organic Search,107246,5,Payment details completed,4453,4.15,75.03,24.97
+Organic Search,107246,6,Order placed,4195,3.91,94.21,5.79
+Paid Search,83561,0,Session start,83561,100.0,100.0,0.0
+Paid Search,83561,1,Product view,71878,86.02,86.02,13.98
+Paid Search,83561,2,Add to cart,11421,13.67,15.89,84.11
+Paid Search,83561,3,Checkout started,6358,7.61,55.67,44.33
+Paid Search,83561,4,Shipping details completed,4173,4.99,65.63,34.37
+Paid Search,83561,5,Payment details completed,3177,3.8,76.13,23.87
+Paid Search,83561,6,Order placed,2975,3.56,93.64,6.36
+Social,86854,0,Session start,86854,100.0,100.0,0.0
+Social,86854,1,Product view,71240,82.02,82.02,17.98
+Social,86854,2,Add to cart,9256,10.66,12.99,87.01
+Social,86854,3,Checkout started,4559,5.25,49.25,50.75
+Social,86854,4,Shipping details completed,2713,3.12,59.51,40.49
+Social,86854,5,Payment details completed,1952,2.25,71.95,28.05
+Social,86854,6,Order placed,1796,2.07,92.01,7.99
+Email,35172,0,Session start,35172,100.0,100.0,0.0
+Email,35172,1,Product view,31789,90.38,90.38,9.62
+Email,35172,2,Add to cart,5367,15.26,16.88,83.12
+Email,35172,3,Checkout started,3140,8.93,58.51,41.49
+Email,35172,4,Shipping details completed,2201,6.26,70.1,29.9
+Email,35172,5,Payment details completed,1700,4.83,77.24,22.76
+Email,35172,6,Order placed,1577,4.48,92.76,7.24
+Direct,60074,0,Session start,60074,100.0,100.0,0.0
+Direct,60074,1,Product view,53324,88.76,88.76,11.24
+Direct,60074,2,Add to cart,9019,15.01,16.91,83.09
+Direct,60074,3,Checkout started,5458,9.09,60.52,39.48
+Direct,60074,4,Shipping details completed,3697,6.15,67.74,32.26
+Direct,60074,5,Payment details completed,2861,4.76,77.39,22.61
+Direct,60074,6,Order placed,2666,4.44,93.18,6.82
+Affiliate,27093,0,Session start,27093,100.0,100.0,0.0
+Affiliate,27093,1,Product view,23073,85.16,85.16,14.84
+Affiliate,27093,2,Add to cart,3403,12.56,14.75,85.25
+Affiliate,27093,3,Checkout started,1805,6.66,53.04,46.96
+Affiliate,27093,4,Shipping details completed,1182,4.36,65.48,34.52
+Affiliate,27093,5,Payment details completed,900,3.32,76.14,23.86
+Affiliate,27093,6,Order placed,851,3.14,94.56,5.44

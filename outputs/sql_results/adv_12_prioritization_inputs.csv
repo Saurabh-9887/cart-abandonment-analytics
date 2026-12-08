@@ -1,0 +1,6 @@
+initiative,funnel_step,reach_sessions,assumed_uplift,impact_score,confidence,effort_weeks,rice_score,expected_incremental_revenue_inr,priority_rank
+Guest checkout + address autofill,Shipping / address form,10141,0.2,3,0.9,6,1521.1,4784933.0,1
+All-in price + shipping calculator,Cart / checkout start,7010,0.1,2,0.7,3,1090.4,1653963.0,2
+UPI + card retry + payment fallback,Payment method / authorization,5841,0.18,2,0.85,4,827.5,2479765.0,3
+Delivery-date transparency,Cart / shipping form,3985,0.06,1,0.6,2,398.5,563905.0,4
+Mobile one-page checkout,Shipping / address form (mobile),5747,0.1,2,0.6,8,287.3,1356675.0,5

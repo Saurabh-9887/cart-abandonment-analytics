@@ -1,0 +1,7 @@
+step_order,step_name,n_prev,n_cur,conversion_pct,ci_low_pct,ci_high_pct
+1,Product view,400000,344969,86.24,86.14,86.35
+2,Add to cart,344969,53523,15.52,15.39,15.64
+3,Checkout started,53523,30042,56.13,55.71,56.55
+4,Shipping details completed,30042,19901,66.24,65.71,66.78
+5,Payment details completed,19901,15043,75.59,74.99,76.18
+6,Order placed,15043,14060,93.47,93.06,93.85

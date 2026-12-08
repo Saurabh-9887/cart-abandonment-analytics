@@ -1,0 +1,8 @@
+step_order,step_name,sessions_reached,pct_of_total_sessions,pct_of_previous_step,drop_off_sessions,drop_off_pct_of_previous,drop_off_stage,share_of_total_dropoff_pct
+0,Session start,400000,100.0,100.0,0,0.0,,0.0
+1,Product view,344969,86.24,86.24,55031,13.76,Before product view,14.26
+2,Add to cart,53523,13.38,15.52,291446,84.48,Product page,75.52
+3,Checkout started,30042,7.51,56.13,23481,43.87,Cart,6.08
+4,Shipping details completed,19901,4.98,66.24,10141,33.76,Shipping / address form,2.63
+5,Payment details completed,15043,3.76,75.59,4858,24.41,Payment method,1.26
+6,Order placed,14060,3.52,93.47,983,6.53,Payment authorization,0.25

@@ -1,0 +1,112 @@
+abandon_stage,device_type,abandon_reason,responses,specified_responses,share_pct
+Before product view,Desktop,Found a better option,1712,10474,16.35
+Before product view,Desktop,Just browsing,4297,10474,41.03
+Before product view,Desktop,Not ready to buy,1218,10474,11.63
+Before product view,Desktop,Other,1072,10474,10.23
+Before product view,Desktop,Price too high,2175,10474,20.77
+Before product view,Mobile,Delivery too slow,1,22732,0.0
+Before product view,Mobile,Found a better option,3692,22732,16.24
+Before product view,Mobile,Just browsing,9426,22732,41.47
+Before product view,Mobile,Not ready to buy,2741,22732,12.06
+Before product view,Mobile,Other,2334,22732,10.27
+Before product view,Mobile,Price too high,4538,22732,19.96
+Before product view,Tablet,Found a better option,577,3605,16.01
+Before product view,Tablet,Just browsing,1524,3605,42.27
+Before product view,Tablet,Not ready to buy,435,3605,12.07
+Before product view,Tablet,Other,339,3605,9.4
+Before product view,Tablet,Price too high,730,3605,20.25
+Cart,Desktop,Changed my mind,721,4787,15.06
+Cart,Desktop,Comparing prices elsewhere,984,4787,20.56
+Cart,Desktop,Delivery too slow,501,4787,10.47
+Cart,Desktop,Extra shipping costs too high,1427,4787,29.81
+Cart,Desktop,Other,568,4787,11.87
+Cart,Desktop,Waiting for a discount,586,4787,12.24
+Cart,Mobile,Changed my mind,1523,9392,16.22
+Cart,Mobile,Comparing prices elsewhere,1902,9392,20.25
+Cart,Mobile,Delivery too slow,906,9392,9.65
+Cart,Mobile,Extra shipping costs too high,2805,9392,29.87
+Cart,Mobile,Forced account creation,1,9392,0.01
+Cart,Mobile,Other,1133,9392,12.06
+Cart,Mobile,Site error / page stuck,1,9392,0.01
+Cart,Mobile,Waiting for a discount,1121,9392,11.94
+Cart,Tablet,Changed my mind,246,1568,15.69
+Cart,Tablet,Comparing prices elsewhere,325,1568,20.73
+Cart,Tablet,Delivery too slow,177,1568,11.29
+Cart,Tablet,Extra shipping costs too high,467,1568,29.78
+Cart,Tablet,Other,159,1568,10.14
+Cart,Tablet,Waiting for a discount,194,1568,12.37
+Payment authorization,Desktop,Card declined,64,292,21.92
+Payment authorization,Desktop,Other,24,292,8.22
+Payment authorization,Desktop,Payment failed / OTP timeout,116,292,39.73
+Payment authorization,Desktop,Payment page too slow,25,292,8.56
+Payment authorization,Desktop,Security / trust concerns,33,292,11.3
+Payment authorization,Desktop,UPI request expired,30,292,10.27
+Payment authorization,Mobile,Card declined,35,316,11.08
+Payment authorization,Mobile,Other,22,316,6.96
+Payment authorization,Mobile,Payment failed / OTP timeout,147,316,46.52
+Payment authorization,Mobile,Payment page too slow,24,316,7.59
+Payment authorization,Mobile,Security / trust concerns,23,316,7.28
+Payment authorization,Mobile,UPI request expired,65,316,20.57
+Payment authorization,Tablet,Card declined,4,67,5.97
+Payment authorization,Tablet,Other,2,67,2.99
+Payment authorization,Tablet,Payment failed / OTP timeout,36,67,53.73
+Payment authorization,Tablet,Payment page too slow,4,67,5.97
+Payment authorization,Tablet,Security / trust concerns,7,67,10.45
+Payment authorization,Tablet,UPI request expired,14,67,20.9
+Payment method,Desktop,Changed my mind,132,1095,12.05
+Payment method,Desktop,Extra costs at payment,187,1095,17.08
+Payment method,Desktop,No preferred payment method,231,1095,21.1
+Payment method,Desktop,Other,137,1095,12.51
+Payment method,Desktop,Payment page too slow,109,1095,9.95
+Payment method,Desktop,Security / trust concerns,299,1095,27.31
+Payment method,Mobile,Changed my mind,226,1812,12.47
+Payment method,Mobile,Extra costs at payment,274,1812,15.12
+Payment method,Mobile,No preferred payment method,548,1812,30.24
+Payment method,Mobile,Other,197,1812,10.87
+Payment method,Mobile,Payment page too slow,259,1812,14.29
+Payment method,Mobile,Security / trust concerns,308,1812,17.0
+Payment method,Tablet,Changed my mind,37,341,10.85
+Payment method,Tablet,Extra costs at payment,55,341,16.13
+Payment method,Tablet,No preferred payment method,97,341,28.45
+Payment method,Tablet,Other,42,341,12.32
+Payment method,Tablet,Payment page too slow,43,341,12.61
+Payment method,Tablet,Security / trust concerns,67,341,19.65
+Product page,Desktop,Changed my mind,1,57678,0.0
+Product page,Desktop,Comparing prices elsewhere,1,57678,0.0
+Product page,Desktop,Delivery too slow,4699,57678,8.15
+Product page,Desktop,Found a better option,10442,57678,18.1
+Product page,Desktop,Just browsing,19596,57678,33.97
+Product page,Desktop,Not ready to buy,5701,57678,9.88
+Product page,Desktop,Other,3427,57678,5.94
+Product page,Desktop,Price too high,13811,57678,23.95
+Product page,Mobile,Delivery too slow,9379,118130,7.94
+Product page,Mobile,Found a better option,21180,118130,17.93
+Product page,Mobile,Just browsing,40413,118130,34.21
+Product page,Mobile,Not ready to buy,11780,118130,9.97
+Product page,Mobile,Other,7118,118130,6.03
+Product page,Mobile,Price too high,28260,118130,23.92
+Product page,Tablet,Delivery too slow,1581,19832,7.97
+Product page,Tablet,Found a better option,3533,19832,17.81
+Product page,Tablet,Just browsing,6739,19832,33.98
+Product page,Tablet,Not ready to buy,1954,19832,9.85
+Product page,Tablet,Other,1156,19832,5.83
+Product page,Tablet,Price too high,4869,19832,24.55
+Shipping / address form,Desktop,Address form too long,404,2212,18.26
+Shipping / address form,Desktop,Delivery too slow,528,2212,23.87
+Shipping / address form,Desktop,Extra shipping costs too high,311,2212,14.06
+Shipping / address form,Desktop,Forced account creation,394,2212,17.81
+Shipping / address form,Desktop,Other,349,2212,15.78
+Shipping / address form,Desktop,Site error / page stuck,226,2212,10.22
+Shipping / address form,Mobile,Address form too long,1161,3848,30.17
+Shipping / address form,Mobile,Delivery too slow,436,3848,11.33
+Shipping / address form,Mobile,Extra shipping costs too high,424,3848,11.02
+Shipping / address form,Mobile,Forced account creation,1030,3848,26.77
+Shipping / address form,Mobile,Other,453,3848,11.77
+Shipping / address form,Mobile,Site error / page stuck,344,3848,8.94
+Shipping / address form,Tablet,Address form too long,183,734,24.93
+Shipping / address form,Tablet,Delivery too slow,123,734,16.76
+Shipping / address form,Tablet,Extra shipping costs too high,87,734,11.85
+Shipping / address form,Tablet,Forced account creation,164,734,22.34
+Shipping / address form,Tablet,No preferred payment method,1,734,0.14
+Shipping / address form,Tablet,Other,104,734,14.17
+Shipping / address form,Tablet,Site error / page stuck,72,734,9.81

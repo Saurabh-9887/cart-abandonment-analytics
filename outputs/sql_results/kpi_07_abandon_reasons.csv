@@ -1,0 +1,48 @@
+abandon_stage,abandon_reason,responses,all_abandoners,specified_responses,response_rate_pct,share_of_step_responses_pct
+Product page,not_specified,95389,291446,196057,67.27,0.0
+Product page,Just browsing,66879,291446,196057,67.27,34.11
+Product page,Price too high,47050,291446,196057,67.27,24.0
+Product page,Found a better option,35227,291446,196057,67.27,17.97
+Product page,Not ready to buy,19473,291446,196057,67.27,9.93
+Product page,Delivery too slow,15698,291446,196057,67.27,8.01
+Product page,Other,11728,291446,196057,67.27,5.98
+Product page,Changed my mind,1,291446,196057,67.27,0.0
+Product page,Comparing prices elsewhere,1,291446,196057,67.27,0.0
+Cart,not_specified,7697,23481,15784,67.22,0.0
+Cart,Extra shipping costs too high,4712,23481,15784,67.22,29.85
+Cart,Comparing prices elsewhere,3220,23481,15784,67.22,20.4
+Cart,Changed my mind,2493,23481,15784,67.22,15.79
+Cart,Waiting for a discount,1901,23481,15784,67.22,12.04
+Cart,Other,1869,23481,15784,67.22,11.84
+Cart,Delivery too slow,1587,23481,15784,67.22,10.05
+Cart,Forced account creation,1,23481,15784,67.22,0.01
+Cart,Site error / page stuck,1,23481,15784,67.22,0.01
+Shipping / address form,not_specified,3330,10141,6811,67.16,0.0
+Shipping / address form,Address form too long,1748,10141,6811,67.16,25.66
+Shipping / address form,Forced account creation,1594,10141,6811,67.16,23.4
+Shipping / address form,Delivery too slow,1091,10141,6811,67.16,16.02
+Shipping / address form,Other,909,10141,6811,67.16,13.35
+Shipping / address form,Extra shipping costs too high,824,10141,6811,67.16,12.1
+Shipping / address form,Site error / page stuck,644,10141,6811,67.16,9.46
+Shipping / address form,No preferred payment method,1,10141,6811,67.16,0.01
+Payment method,not_specified,1607,4858,3251,66.92,0.0
+Payment method,No preferred payment method,877,4858,3251,66.92,26.98
+Payment method,Security / trust concerns,674,4858,3251,66.92,20.73
+Payment method,Extra costs at payment,517,4858,3251,66.92,15.9
+Payment method,Payment page too slow,411,4858,3251,66.92,12.64
+Payment method,Changed my mind,395,4858,3251,66.92,12.15
+Payment method,Other,377,4858,3251,66.92,11.6
+Payment authorization,not_specified,307,983,676,68.77,0.0
+Payment authorization,Payment failed / OTP timeout,300,983,676,68.77,44.38
+Payment authorization,UPI request expired,109,983,676,68.77,16.12
+Payment authorization,Card declined,103,983,676,68.77,15.24
+Payment authorization,Security / trust concerns,63,983,676,68.77,9.32
+Payment authorization,Payment page too slow,53,983,676,68.77,7.84
+Payment authorization,Other,48,983,676,68.77,7.1
+Before product view,not_specified,18144,55031,36887,67.03,0.0
+Before product view,Just browsing,15280,55031,36887,67.03,41.42
+Before product view,Price too high,7458,55031,36887,67.03,20.22
+Before product view,Found a better option,5994,55031,36887,67.03,16.25
+Before product view,Not ready to buy,4400,55031,36887,67.03,11.93
+Before product view,Other,3754,55031,36887,67.03,10.18
+Before product view,Delivery too slow,1,55031,36887,67.03,0.0

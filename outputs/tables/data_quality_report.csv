@@ -1,0 +1,25 @@
+table,check,rows_affected,pct_of_table,action
+products,duplicate product ids,0,0.0,removed duplicates
+products,invalid prices repaired,0,0.0,replaced with median
+events,event_name variants normalised,31659,2.507,canonical event names
+events,invalid event names dropped,0,0.0,dropped rows
+events,raw step_index corrected,2055,0.163,re-derived from event_name
+events,invalid timestamps dropped,385,0.03,dropped rows
+events,timestamps outside 2025 dropped,0,0.0,dropped rows
+events,duplicate event_id removed,5031,0.398,kept first
+events,exact duplicate events removed,0,0.0,kept first
+events,invalid prices repaired from catalog,3916,0.31,negatives/missing replaced by product price
+events,product events missing product_id,0,0.0,kept; excluded from product joins
+sessions,duplicate sessions removed,800,0.2,kept first
+sessions,invalid session_start dropped,0,0.0,dropped rows
+sessions,missing/invalid device imputed,837,0.209,set to Unknown
+sessions,negative cart values repaired,29,0.007,replaced from add_to_cart events where possible
+sessions,missing exit-survey reasons,69407,17.317,set to not_specified
+sessions,sessions with no surviving events,11,0.003,retained at step 0; excluded from event-log reconciliation
+sessions,cart values rebuilt from events,29,0.007,used sum of add_to_cart line values
+orders,duplicate orders removed,42,0.298,kept first
+orders,invalid order values repaired,0,0.0,replaced with median
+orders,orders without a matching session,0,0.0,audited; none expected
+sessions,conversions recovered from order rows,4,0.001,set max_step = 6
+sessions,order_placed sessions without order row,0,0.0,order value imputed from cart
+sessions,sessions reaching a step without its event,37,0.009,corrupt timestamps dropped; max_step remains authoritative

@@ -1,0 +1,7 @@
+primary_category,checkouts,orders,checkout_completion_pct,checkout_to_shipping_pct,revenue_at_risk_inr,worst_rank,best_rank
+Electronics,4968,2062,41.51,58.41,52800624.0,1,6
+Fashion,9670,4446,45.98,65.96,27718199.0,2,5
+Home & Kitchen,3785,1805,47.69,67.34,10578376.0,3,4
+Sports,2608,1250,47.93,66.3,5777550.0,4,3
+Beauty,5700,2801,49.14,69.6,8397018.0,5,2
+Grocery,3311,1696,51.22,71.76,3644126.0,6,1

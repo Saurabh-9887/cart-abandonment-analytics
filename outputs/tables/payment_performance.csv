@@ -1,0 +1,6 @@
+payment_method,payment_sessions,orders,revenue_inr,avg_attempts,success_rate_pct,failed_sessions,failure_rate_pct,top_failure_reason
+UPI,6263,6134,14128871.6,1.02,97.94,129,2.06,UPI collect request expired
+Card,4477,4031,9742342.5,1.19,90.04,446,9.96,OTP timeout
+Wallet,1491,1390,3219231.25,1.07,93.23,101,6.77,Wallet server error
+Netbanking,1468,1236,3021146.75,1.25,84.2,232,15.8,Bank page timeout
+COD,1344,1269,3062053.55,1.05,94.42,75,5.58,Pincode not serviceable

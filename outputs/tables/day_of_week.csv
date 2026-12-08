@@ -1,0 +1,8 @@
+day_of_week,day_name,sessions,orders,conversion_pct
+0,Monday,51237,1802,3.52
+1,Tuesday,54074,1832,3.39
+2,Wednesday,56409,1972,3.5
+3,Thursday,53865,1915,3.56
+4,Friday,59372,2079,3.5
+5,Saturday,63228,2248,3.56
+6,Sunday,61815,2212,3.58

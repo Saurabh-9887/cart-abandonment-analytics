@@ -1,0 +1,5 @@
+device_type,sessions,product_views,carts,checkouts,shipping_completed,payment_completed,orders,conversion_pct,cart_rate_pct,cart_abandonment_pct
+Mobile,239359,205290,29482,15517,9770,7073,6611,2.76,12.32,77.58
+Desktop,119667,104162,18455,11303,8034,6388,5965,4.98,15.42,67.68
+Tablet,40137,34786,5464,3158,2060,1549,1452,3.62,13.61,73.43
+Unknown,837,731,122,64,37,33,32,3.82,14.58,73.77

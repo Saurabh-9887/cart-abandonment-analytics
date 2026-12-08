@@ -1,0 +1,29 @@
+device_type,group_sessions,step_order,step_name,sessions_reached,pct_of_group_sessions,pct_of_previous_step,drop_off_pct_of_previous
+Mobile,239359,0,Session start,239359,100.0,100.0,0.0
+Mobile,239359,1,Product view,205290,85.77,85.77,14.23
+Mobile,239359,2,Add to cart,29482,12.32,14.36,85.64
+Mobile,239359,3,Checkout started,15517,6.48,52.63,47.37
+Mobile,239359,4,Shipping details completed,9770,4.08,62.96,37.04
+Mobile,239359,5,Payment details completed,7073,2.95,72.4,27.6
+Mobile,239359,6,Order placed,6611,2.76,93.47,6.53
+Desktop,119667,0,Session start,119667,100.0,100.0,0.0
+Desktop,119667,1,Product view,104162,87.04,87.04,12.96
+Desktop,119667,2,Add to cart,18455,15.42,17.72,82.28
+Desktop,119667,3,Checkout started,11303,9.45,61.25,38.75
+Desktop,119667,4,Shipping details completed,8034,6.71,71.08,28.92
+Desktop,119667,5,Payment details completed,6388,5.34,79.51,20.49
+Desktop,119667,6,Order placed,5965,4.98,93.38,6.62
+Tablet,40137,0,Session start,40137,100.0,100.0,0.0
+Tablet,40137,1,Product view,34786,86.67,86.67,13.33
+Tablet,40137,2,Add to cart,5464,13.61,15.71,84.29
+Tablet,40137,3,Checkout started,3158,7.87,57.8,42.2
+Tablet,40137,4,Shipping details completed,2060,5.13,65.23,34.77
+Tablet,40137,5,Payment details completed,1549,3.86,75.19,24.81
+Tablet,40137,6,Order placed,1452,3.62,93.74,6.26
+Unknown,837,0,Session start,837,100.0,100.0,0.0
+Unknown,837,1,Product view,731,87.34,87.34,12.66
+Unknown,837,2,Add to cart,122,14.58,16.69,83.31
+Unknown,837,3,Checkout started,64,7.65,52.46,47.54
+Unknown,837,4,Shipping details completed,37,4.42,57.81,42.19
+Unknown,837,5,Payment details completed,33,3.94,89.19,10.81
+Unknown,837,6,Order placed,32,3.82,96.97,3.03

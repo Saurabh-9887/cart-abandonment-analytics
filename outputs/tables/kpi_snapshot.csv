@@ -1,0 +1,28 @@
+metric,value,unit
+total_sessions,400000,count
+unique_visitors,199271,count
+product_view_sessions,344969,count
+cart_sessions,53523,count
+checkout_starts,30042,count
+shipping_completed,19901,count
+payment_completed,15043,count
+orders,14060,count
+overall_conversion_pct,3.52,%
+cart_abandonment_rate_pct,73.73,%
+checkout_completion_pct,46.8,%
+avg_order_value_inr,2359.43,INR
+gross_revenue_inr,33173645.65,INR
+net_revenue_inr,31817494.5,INR
+abandoned_cart_value_inr,108915893.0,INR
+recoverable_revenue_inr,16337383.95,INR (15% recovery assumption)
+mobile_session_share_pct,59.84,%
+mobile_conversion_pct,2.76,%
+desktop_conversion_pct,4.98,%
+mobile_desktop_conversion_gap_pp,2.22,pp
+returning_visitor_share_pct,36.14,%
+avg_cart_value_inr,2640.39,INR
+avg_session_duration_sec,90.0,seconds
+payment_failure_rate_pct,6.53,%
+return_cancel_rate_pct,4.25,%
+biggest_checkout_drop_stage,Shipping / address form,stage
+biggest_checkout_drop_pct,33.76,%

@@ -1,0 +1,5 @@
+abandon_stage,abandoned_sessions,abandoned_cart_value_inr,avg_cart_value_inr,mobile_share_pct,share_of_revenue_at_risk_pct,top_reason
+Cart,23481,66453081.0,2830.08,59.5,61.01,Extra shipping costs too high
+Shipping / address form,10141,28184257.0,2779.24,56.7,25.88,Address form too long
+Payment method,4858,11939244.0,2457.65,55.5,10.96,No preferred payment method
+Payment authorization,983,2339311.0,2379.77,47.0,2.15,Payment failed / OTP timeout

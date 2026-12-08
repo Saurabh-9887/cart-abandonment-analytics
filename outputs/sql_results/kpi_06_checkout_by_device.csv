@@ -1,0 +1,5 @@
+device_type,checkout_starts,shipping_completed,payment_completed,orders,checkout_to_shipping_pct,shipping_to_payment_pct,payment_to_order_pct,shipping_drop_pct
+Mobile,15517,9770,7073,6611,62.96,72.4,93.47,37.04
+Desktop,11303,8034,6388,5965,71.08,79.51,93.38,28.92
+Tablet,3158,2060,1549,1452,65.23,75.19,93.74,34.77
+Unknown,64,37,33,32,57.81,89.19,96.97,42.19

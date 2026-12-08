@@ -1,0 +1,4 @@
+device_type,product_view_pct,cart_pct,checkout_pct,shipping_pct,payment_pct,order_pct
+Mobile,85.77,14.36,52.63,62.96,72.4,93.47
+Desktop,87.04,17.72,61.25,71.08,79.51,93.38
+Gap (desktop - mobile),1.28,3.36,8.61,8.12,7.12,-0.09
